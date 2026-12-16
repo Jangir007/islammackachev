@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Islam Makhachev — 2-3 Years Dagestan</title>
+<meta name="description" content="Digital tribute to Islam Makhachev, two-division UFC champion from Dagestan: career, martial arts, achievements.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080808'/%3E%3Cpath d='M4 52 24 16l10 18 8-10 18 28z' fill='%23e10600'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--red:#e10600;--g:#9a9a9a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;font:400 16px/1.6 Inter,sans-serif;overflow-x:hidden}body.lock{overflow:hidden}
+h1,h2,h3,.an{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;line-height:.95}
+a{color:inherit;text-decoration:none}
+/* intro */
+#intro{position:fixed;inset:0;z-index:300;background:#000;display:flex;align-items:center;justify-content:center;flex-direction:column;transition:opacity 1.2s,visibility 1.2s}
+#intro.out{opacity:0;visibility:hidden}
+#intro h1{font-size:clamp(46px,12vw,190px);text-align:center;letter-spacing:2px}
+#intro .l{display:inline-block;opacity:0;transform:translateY(80px) scale(.8);filter:blur(14px);animation:fl 1.4s cubic-bezier(.2,.8,.2,1) forwards}
+#intro .l.r{color:var(--red)}
+@keyframes fl{to{opacity:1;transform:none;filter:none}}
+#intro small{margin-top:30px;letter-spacing:6px;color:#666;font-size:12px;opacity:0;animation:fl 1s 3.1s forwards}
+#skip{position:absolute;bottom:30px;right:30px;background:none;border:1px solid #444;color:#888;padding:8px 18px;font-size:11px;letter-spacing:3px;cursor:pointer}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:linear-gradient(#080808dd,transparent);backdrop-filter:blur(5px)}
+.logo{font-family:Anton;font-size:22px;letter-spacing:2px}.logo b{color:var(--red)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:12px;letter-spacing:2px;text-transform:uppercase}nav ul a:hover{color:var(--red)}
+.burger{display:none;background:none;border:0;width:34px;height:24px;position:relative;z-index:60}
+.burger i{position:absolute;left:0;width:100%;height:2px;background:#fff;transition:.4s}.burger i:nth-child(1){top:2px}.burger i:nth-child(2){top:11px}.burger i:nth-child(3){top:20px}
+.burger.on i:nth-child(1){top:11px;transform:rotate(45deg)}.burger.on i:nth-child(2){opacity:0}.burger.on i:nth-child(3){top:11px;transform:rotate(-45deg)}
+@media(max-width:900px){.burger{display:block}nav ul{position:fixed;inset:0;background:#080808;flex-direction:column;justify-content:center;align-items:center;font-size:26px;clip-path:circle(0 at 95% 5%);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}nav ul.open{clip-path:circle(150% at 95% 5%)}}
+section{padding:14vh 5vw;position:relative}
+.tag{color:var(--red);letter-spacing:4px;font-size:12px;text-transform:uppercase;display:block;margin-bottom:16px}
+h2{font-size:clamp(48px,9vw,140px);margin-bottom:6vh}
+.rv{opacity:0;transform:translateY(60px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+/* hero */
+#hero{height:100vh;min-height:640px;padding:0;display:flex;align-items:center;overflow:hidden}
+#hero video,#hero .fb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+#hero .fb{background:radial-gradient(circle at 70% 30%,#e1060055,transparent 55%),linear-gradient(160deg,#1c1c1c,#080808)}
+#hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080808 3%,#08080899 40%,#08080866),linear-gradient(90deg,#080808dd,transparent 75%)}
+#snow{position:absolute;inset:0;z-index:3;pointer-events:none}
+.mt{position:absolute;left:0;right:0;bottom:-2px;z-index:4;width:100%;height:30vh;pointer-events:none}
+.hc{position:relative;z-index:5;padding:0 5vw;max-width:1300px}
+.q{font-size:clamp(40px,8.5vw,138px);letter-spacing:-1px}.q em{font-style:normal;color:var(--red)}
+.q .w{display:inline-block;opacity:0;transform:translateY(60px);transition:1s cubic-bezier(.2,.8,.2,1)}
+.go .q .w{opacity:1;transform:none}
+.by{margin:26px 0 34px;font-family:Anton;font-size:clamp(18px,2.6vw,34px);letter-spacing:5px;opacity:0;transition:1.2s 1.6s}.go .by{opacity:1}.by span{color:var(--red)}
+.btn{display:inline-block;padding:18px 44px;background:var(--red);font-weight:600;letter-spacing:3px;font-size:13px;text-transform:uppercase;position:relative;overflow:hidden;transition:.4s;animation:pulse 2.4s infinite}
+.btn:after{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,#fff5,transparent);transition:.6s}.btn:hover:after{left:140%}.btn:hover{transform:translateY(-3px);letter-spacing:5px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #e1060088}70%{box-shadow:0 0 0 22px #e1060000}100%{box-shadow:0 0 0 0 #e1060000}}
+.scroll{position:absolute;bottom:34px;right:5vw;z-index:6;writing-mode:vertical-rl;font-size:11px;letter-spacing:4px;color:#aaa}
+/* marquee */
+.mq{background:var(--red);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1.2deg);margin:-20px -2vw 0;position:relative;z-index:6}
+.mq div{display:inline-block;font-family:Anton;font-size:28px;letter-spacing:3px;animation:mq 28s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+/* arts */
+.ag{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;perspective:1000px}
+.ac{border:1px solid #2a2a2a;padding:36px 26px;background:#0e0e0e;transition:transform .2s,border-color .3s;transform-style:preserve-3d}
+.ac:hover{border-color:var(--red)}.ac i{font-style:normal;font-family:Anton;font-size:64px;color:#222;transition:.4s}.ac:hover i{color:var(--red)}
+.ac h3{font-size:28px;margin:8px 0}.ac p{color:#999;font-size:14px}
+/* timeline */
+.tl{border-left:2px solid #333;padding-left:40px}
+.ev{position:relative;margin-bottom:60px;cursor:pointer}
+.ev:before{content:"";position:absolute;left:-49px;top:12px;width:16px;height:16px;border-radius:50%;background:#080808;border:3px solid var(--red);transition:.3s}
+.ev:hover:before,.ev.act:before{background:var(--red);box-shadow:0 0 22px var(--red)}
+.ev .y{font-family:Anton;font-size:clamp(44px,6vw,84px);color:var(--red)}.ev h3{font-size:clamp(26px,3.4vw,44px);margin:4px 0 8px}
+.ev p{color:#aaa;max-width:640px;max-height:0;overflow:hidden;transition:.6s}.ev.act p,.ev:hover p{max-height:220px}
+@media(hover:none){.ev p{max-height:220px}}
+/* stats */
+#stats{background:#0d0d0d}.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2px;background:#222}
+.st{background:#080808;padding:50px 20px;text-align:center;transition:.4s}.st:hover{background:var(--red)}
+.st .n{font-family:Anton;font-size:clamp(70px,9vw,130px);line-height:1}.st span{display:block;letter-spacing:3px;font-size:12px;color:var(--g);text-transform:uppercase;margin-top:10px}.st:hover span{color:#fff}
+.note{color:#666;font-size:12px;margin-top:16px}
+/* fights */
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;perspective:1000px}
+.fc{background:#111;padding:0;overflow:hidden;border-bottom:3px solid transparent;transition:transform .2s,border-color .3s}.fc:hover{border-color:var(--red)}
+.fc .ph{aspect-ratio:16/10;background:#151515 center/cover;position:relative}.fc .ph:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#e1060044,transparent 60%),#141414}.fc .ph.ok:before{display:none}
+.fc .b{padding:22px}.res{display:inline-block;background:#fff;color:#000;font-weight:600;font-size:11px;padding:2px 10px;margin-bottom:8px}
+.fc h3{font-size:28px}.fc .m{color:var(--red);font-size:12px;letter-spacing:2px;text-transform:uppercase;margin:8px 0}.fc p{color:#aaa;font-size:14px}
+/* ig */
+#ig{text-align:center;background:linear-gradient(180deg,#080808,#1a0200 60%,#080808)}#ig h2{margin-bottom:30px}#ig p{color:#bbb;margin-bottom:40px}
+footer{padding:36px 5vw;text-align:center;color:#666;font-size:12px;border-top:1px solid #1c1c1c}
+/* mountain cursor */
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;pointer-events:none;z-index:500;display:none;transition:transform .2s;will-change:left,top}
+.cur svg{width:100%;height:100%;filter:drop-shadow(0 0 8px #e10600aa);transition:transform .3s}
+.cur.h svg{transform:scale(1.9)}
+.tr{position:fixed;width:12px;height:12px;pointer-events:none;z-index:499;opacity:.7;animation:tr .8s forwards;clip-path:polygon(50% 0,100% 100%,0 100%);background:var(--red)}
+@keyframes tr{to{opacity:0;transform:translateY(26px) scale(.2)}}
+@media(hover:hover) and (pointer:fine){.cur{display:block}*{cursor:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.q .w,.by{opacity:1;transform:none}#intro .l,#intro small{opacity:1;transform:none;filter:none}}
+</style></head><body class="lock">
+<div class="cur"><svg viewBox="0 0 34 34"><path d="M2 31 13 9l6 10 4-6 9 18z" fill="#e10600"/><path d="M13 9l-3.6 7.2 2.2-1.3 1.4 2 1.4-2 2.2 1.3z" fill="#fff"/></svg></div>
+
+<div id="intro"><h1 id="it"></h1><small>THE JOURNEY STARTS IN THE MOUNTAINS</small><button id="skip">SKIP</button></div>
+
+<nav><a href="#hero" class="logo">ISLAM<b>.</b>M</a><button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+<ul><li><a href="#arts">Martial Arts</a></li><li><a href="#career">Career</a></li><li><a href="#stats">Stats</a></li><li><a href="#fights">Fights</a></li><li><a href="#ig">Instagram</a></li></ul></nav>
+
+<header id="hero">
+<video id="vid" autoplay muted loop playsinline preload="auto"><source src="2-3yearsdagestan.mp4" type="video/mp4"></video><div class="fb" id="fb" hidden></div>
+<canvas id="snow"></canvas>
+<div class="hc"><h1 class="q" id="q"></h1>
+<p class="by">— Islam Makhachev, <span>UFC Champion</span></p><a class="btn" href="#arts">Explore the legacy</a></div>
+<div class="scroll">SCROLL</div>
+<svg class="mt" viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 300V190l140-90 120 80 160-150 170 130 130-70 190 120 150-110 180 130 140-80v250z" fill="#080808"/><path d="M0 300V230l180-70 150 60 200-110 200 120 170-80 220 100 320-90v140z" fill="#080808" opacity=".7"/></svg></header>
+
+<div class="mq"><div id="mq"></div></div>
+
+<section id="arts"><span class="tag">01 / The Base</span><h2 class="rv">Born<br>fighter</h2>
+<div class="ag">
+<div class="ac rv"><i>01</i><h3>Taekwondo</h3><p>The first discipline, from age seven in Dagestan under Seyfula Magomedov.</p></div>
+<div class="ac rv"><i>02</i><h3>Combat Sambo</h3><p>A World Combat Sambo champion before the UFC. This is the core of his style.</p></div>
+<div class="ac rv"><i>03</i><h3>Wrestling & Judo</h3><p>Takedowns, cage control and pressure learned in the Nurmagomedov gym.</p></div>
+<div class="ac rv"><i>04</i><h3>Grappling</h3><p>Chokes and submissions: 13 of his wins end by submission.</p></div>
+<div class="ac rv"><i>05</i><h3>MMA</h3><p>Striking sharpened at AKA in San Jose; two UFC belts and a 17-fight win streak.</p></div></div></section>
+
+<section id="career"><span class="tag">02 / The Road</span><h2 class="rv">Full<br>career</h2>
+<div class="tl">
+<div class="ev rv"><div class="y">2010</div><h3>Pro MMA debut</h3><p>Starts his professional MMA career in Dagestan, coached by Abdulmanap Nurmagomedov, alongside Khabib.</p></div>
+<div class="ev rv"><div class="y">2015</div><h3>UFC debut</h3><p>Enters the Octagon. His only career loss came here, and it started the streak that followed.</p></div>
+<div class="ev rv"><div class="y">2022</div><h3>UFC Lightweight Champion</h3><p>UFC 280, October 22: submits Charles Oliveira in round 2 for the vacant title.</p></div>
+<div class="ev rv"><div class="y">2023</div><h3>Beats Volkanovski twice</h3><p>UFC 284 (Feb 11): unanimous decision. UFC 294 (Oct 21, Abu Dhabi): round 1 knockout.</p></div>
+<div class="ev rv"><div class="y">2024</div><h3>Poirier submitted</h3><p>UFC 302 (June 1): submission in round 5, another title defense.</p></div>
+<div class="ev rv"><div class="y">2025</div><h3>Two-division champion</h3><p>UFC 311 win over Arman Tsarukyan in January; in November he beats Jack Della Maddalena at UFC 322 and takes the welterweight title.</p></div>
+<div class="ev rv"><div class="y">2026</div><h3>Welterweight defense</h3><p>UFC 330 (Aug 15): beats Ian Machado Garry by decision and keeps the belt. Pound-for-pound #1.</p></div>
+</div></section>
+
+<section id="stats"><span class="tag">03 / The Numbers</span><h2 class="rv">Record</h2>
+<div class="sg">
+<div class="st rv"><div class="n" data-n="29">0</div><span>Wins</span></div>
+<div class="st rv"><div class="n" data-n="1">0</div><span>Loss</span></div>
+<div class="st rv"><div class="n" data-n="5">0</div><span>Knockouts</span></div>
+<div class="st rv"><div class="n" data-n="13">0</div><span>Submissions</span></div>
+<div class="st rv"><div class="n" data-n="17">0</div><span>Win streak</span></div>
+<div class="st rv"><div class="n" data-n="2">0</div><span>UFC titles</span></div></div>
+<p class="note">Source: UFC.com after UFC 330 (Aug 2026). Check ufc.com/athlete/islam-makhachev for live numbers.</p></section>
+
+<section id="fights"><span class="tag">04 / Legendary</span><h2 class="rv">Big<br>fights</h2>
+<div class="fg">
+<article class="fc rv"><div class="ph" data-i="0"></div><div class="b"><span class="res">WIN</span><h3>Charles Oliveira</h3><div class="m">Oct 22, 2022 · UFC 280 · Submission R2</div><p>Won the vacant lightweight title.</p></div></article>
+<article class="fc rv"><div class="ph" data-i="1"></div><div class="b"><span class="res">WIN</span><h3>Alexander Volkanovski I</h3><div class="m">Feb 11, 2023 · UFC 284 · Unanimous decision</div><p>Five hard rounds against the best pound-for-pound fighter.</p></div></article>
+<article class="fc rv"><div class="ph" data-i="2"></div><div class="b"><span class="res">WIN</span><h3>Alexander Volkanovski II</h3><div class="m">Oct 21, 2023 · UFC 294 · KO R1</div><p>The rematch in Abu Dhabi ended in the first round.</p></div></article>
+<article class="fc rv"><div class="ph" data-i="3"></div><div class="b"><span class="res">WIN</span><h3>Dustin Poirier</h3><div class="m">Jun 1, 2024 · UFC 302 · Submission R5</div><p>A late finish against a dangerous veteran.</p></div></article>
+<article class="fc rv"><div class="ph" data-i="4"></div><div class="b"><span class="res">WIN</span><h3>Jack Della Maddalena</h3><div class="m">Nov 15, 2025 · UFC 322 · Decision</div><p>Moved up to welterweight and took a second belt.</p></div></article>
+<article class="fc rv"><div class="ph" data-i="5"></div><div class="b"><span class="res">WIN</span><h3>Ian Machado Garry</h3><div class="m">Aug 15, 2026 · UFC 330 · Decision</div><p>First defense of the welterweight title.</p></div></article></div></section>
+
+<section id="ig"><span class="tag">05 / Social</span><h2 class="rv">Follow<br>the champion</h2><p>Training, travel and life of a UFC champion.</p>
+<a class="btn" href="https://www.instagram.com/islam_makhachev/" target="_blank" rel="noopener">Follow on Instagram</a></section>
+<footer>Unofficial fan tribute. Photos: Wikimedia Commons. Put 2-3yearsdagestan.mp4 in the same folder as this file.</footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// intro letters
+const it=$('#it');"2-3 YEARS".split('').forEach((c,i)=>it.insertAdjacentHTML('beforeend',`<span class="l" style="animation-delay:${.2+i*.09}s">${c===' '?'&nbsp;':c}</span>`));
+it.insertAdjacentHTML('beforeend','<br>');"DAGESTAN".split('').forEach((c,i)=>it.insertAdjacentHTML('beforeend',`<span class="l r" style="animation-delay:${1.1+i*.09}s">${c}</span>`));
+// hero quote
+const q=$('#q');q.innerHTML='SEND HIM <em>2-3 YEARS</em> DAGESTAN AND FORGET'.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*.18}s">${w.replace('<em>','').replace('</em>','')}</span>`).join(' ').replace('2-3</span> <span class="w" style="transition-delay:'+'','2-3</span> <span class="w" style="transition-delay:');
+$$('#q .w').forEach((w,i)=>{if(i===2||i===3)w.style.color='#e10600'});
+function openSite(){const n=$('#intro');if(n.classList.contains('out'))return;n.classList.add('out');document.body.classList.remove('lock');setTimeout(()=>$('#hero').classList.add('go'),500)}
+setTimeout(openSite,4800);$('#skip').onclick=openSite;
+// video fallback
+const v=$('#vid');v.addEventListener('error',()=>{v.hidden=true;$('#fb').hidden=false},true);v.querySelector('source').addEventListener('error',()=>{v.hidden=true;$('#fb').hidden=false});
+v.play&&v.play().catch(()=>{});
+// menu
+const bg=$('.burger'),ul=$('nav ul');bg.onclick=()=>{bg.classList.toggle('on');ul.classList.toggle('open')};$$('nav ul a').forEach(a=>a.onclick=()=>{bg.classList.remove('on');ul.classList.remove('open')});
+// marquee
+$('#mq').innerHTML=Array(16).fill('2-3 YEARS DAGESTAN &nbsp;★&nbsp; UFC CHAMPION &nbsp;★&nbsp; 29-1 &nbsp;★&nbsp; ').join('');
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');const n=e.target.querySelector('[data-n]');
+if(n){const t=+n.dataset.n,s=performance.now();(function f(x){const p=Math.min((x-s)/1800,1);n.textContent=Math.round(t*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(f)})(s)}io.unobserve(e.target)}),{threshold:.15});
+$$('.rv').forEach(e=>io.observe(e));
+$$('.ev').forEach(e=>e.onclick=()=>e.classList.toggle('act'));
+// 3D tilt
+$$('.ac,.fc').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*12}deg) rotateX(${-y*12}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+// parallax
+const hv=$('#vid');addEventListener('scroll',()=>{const y=scrollY;if(y<innerHeight*1.2){const t=`translateY(${y*.3}px) scale(${1+y/3000})`;hv.style.transform=t;$('#fb').style.transform=t}},{passive:true});
+// snow
+const cv=$('#snow'),cx=cv.getContext('2d');let W,H,fl=[];function rs(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<90;i++)fl.push({x:Math.random()*1e3,y:Math.random()*1e3,r:Math.random()*2+.5,s:Math.random()*.6+.2,d:Math.random()*Math.PI});
+(function sn(){cx.clearRect(0,0,W,H);cx.fillStyle='#ffffffaa';fl.forEach(f=>{f.y+=f.s;f.d+=.01;f.x+=Math.sin(f.d)*.4;if(f.y>H){f.y=-5;f.x=Math.random()*W}cx.beginPath();cx.arc(f.x%W,f.y,f.r,0,7);cx.fill()});requestAnimationFrame(sn)})();
+// mountain cursor
+const c=$('.cur');let lt=0;addEventListener('mousemove',e=>{c.style.left=e.clientX-17+'px';c.style.top=e.clientY-17+'px';const n=Date.now();if(n-lt>70){lt=n;const t=document.createElement('i');t.className='tr';t.style.left=e.clientX-6+'px';t.style.top=e.clientY+8+'px';document.body.appendChild(t);setTimeout(()=>t.remove(),800)}});
+document.addEventListener('mouseover',e=>c.classList.toggle('h',!!e.target.closest('a,button,.ev,.ac,.fc')));
+// photos from Wikimedia Commons
+const slots=$$('[data-i]'),strip=h=>(h||'').replace(/<[^>]+>/g,'');
+(async()=>{let r=[];try{for(const q of ['Islam Makhachev','Makhachev UFC']){const j=await(await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch='+encodeURIComponent(q)+'&prop=imageinfo&iiprop=url|mime&iiurlwidth=900')).json();
+Object.values((j.query||{}).pages||{}).forEach(p=>{const i=(p.imageinfo||[])[0];if(i&&/jpeg|png/.test(i.mime)&&!r.includes(i.thumburl))r.push(i.thumburl)})}}catch(e){}
+if(r.length)slots.forEach((el,k)=>{const im=new Image();im.onload=()=>{el.style.backgroundImage=`url("${r[k%r.length]}")`;el.classList.add('ok')};im.src=r[k%r.length]})})();
+</script></body></html>
